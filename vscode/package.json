@@ -1,0 +1,55 @@
+{
+    "name": "pmlang",
+    "displayName": "PMLang",
+    "description": "PMLang language support for Visual Studio Code",
+    "version": "0.0.1",
+    "publisher": "parseclab",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/parseclab/pmlang-editors"
+    },
+    "engines": {
+        "vscode": "^1.90.0"
+    },
+    "categories": [
+        "Programming Languages"
+    ],
+    "activationEvents": [],
+    "main": "./dist/extension.js",
+    "contributes": {
+        "languages": [
+            {
+                "id": "pmlang",
+                "aliases": [
+                    "PMLang",
+                    "pmlang"
+                ],
+                "extensions": [
+                    ".pmlang"
+                ],
+                "configuration": "./language-configuration.json"
+            }
+        ],
+        "grammars": [
+            {
+                "language": "pmlang",
+                "scopeName": "source.pmlang",
+                "path": "../shared/syntaxes/pml.tmLanguage.json"
+            }
+        ]
+    },
+    "devDependencies": {
+        "@types/vscode": "^1.90.0",
+        "@vscode/vsce": "^3.0.0",
+        "typescript": "catalog:"
+    },
+    "scripts": {
+        "build": "tsc",
+        "package": "vsce package",
+        "check": "tsc --noEmit"
+    },
+    "dependencies": {
+        "vscode-languageclient": "^10.0.1"
+    }
+}

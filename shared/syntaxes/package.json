@@ -1,0 +1,17 @@
+{
+    "name": "@shared/syntaxes",
+    "type": "module",
+    "devDependencies": {
+        "@types/bun": "catalog:"
+    },
+    "peerDependencies": {
+        "typescript": "catalog:"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+
+    "exports": {
+        "./tm": "./pml.tmLanguage.json"
+    }
+}
